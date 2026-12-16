@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222715-5008-AdjacentIntervalProductsAreOneModuloAPrime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1c8eededbb79818c5781fb5e08f900a365f0643cb3076de7c781d0e874ee2adf",
+      "source": {
+        "revision": "f91b4e64b986a4b8ceae0d1d1660c549772837d3",
+        "path": "README.md",
+        "sha256": "46bcd918bb83bd3fbe39f3b18d034142349d63fbc10cf1601bdb4405dcf8cf59",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Guy, Unsolved Problems in Number Theory, 3rd ed. (2004), p. 54, A15, “Congruent products of consecutive numbers,” opening paragraph reporting Erdős’s letter of 31 October 1979 and the suggestion for any number of products. Erdős Problems no. 1056, main question.",
+        "prior_credit": "Guy records Erdős’s two-interval example and his suggestion for arbitrary interval counts. Erdős Problems credits Andrzej Mąkowski with a three-interval example."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k\\ge 2$, is there a prime $p$ and a sequence of $k$ adjacent, nonempty intervals $I_1,\\ldots,I_k$ such that every interval product is congruent to one modulo that same prime?\n\n$$\\prod_{n\\in I_i} n \\equiv 1 \\pmod{p}\\qquad (1\\le i\\le k).$$",
+          "title": "Erdős’s question on adjacent interval products equal to one modulo a prime",
+          "value": "The formalization fixes the requirement that one prime work for every block of a gapless partition, for any prescribed number of nonempty blocks."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 2$，是否存在一个素数 $p$ 和 $k$ 个依次相邻的非空区间 $I_1,\\ldots,I_k$，使每个区间内所有整数的乘积对同一个素数取模都余一？\n\n$$\\prod_{n\\in I_i} n \\equiv 1 \\pmod{p}\\qquad (1\\le i\\le k).$$",
+          "title": "埃尔德什关于相邻区间的乘积模同一素数均余一的问题",
+          "value": "形式化明确了同余条件中的量词。给定任意不小于二的段数，各非空区间必须首尾相接，且各段乘积都要对同一个素数取模余一。"
+        }
+      }
+    }
+  }
 }
