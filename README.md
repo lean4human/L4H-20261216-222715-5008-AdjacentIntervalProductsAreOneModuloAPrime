@@ -1,3 +1,23 @@
+# Erdős’s question on adjacent interval products equal to one modulo a prime
+
+## Original statement
+
+For every integer $k\ge 2$, is there a prime $p$ and a sequence of $k$ adjacent, nonempty intervals $I_1,\ldots,I_k$ such that every interval product is congruent to one modulo that same prime?
+
+$$\prod_{n\in I_i} n \equiv 1 \pmod{p}\qquad (1\le i\le k).$$
+
+## Source or original work
+
+Paul Erdős’s letter of 31 October 1979, as reported by Richard K. Guy in Unsolved Problems in Number Theory (3rd ed., 2004), A15, p. 54. Erdős Problems no. 1056 gives the explicit formulation for arbitrary interval counts.
+
+## Definitions and assumptions
+
+The intervals consist of nonnegative integers. They are consecutive in order and meet without gaps, with strictly increasing natural-number boundaries $a_0<a_1<\cdots<a_k$.
+
+$$I_i=\{a_{i-1},a_{i-1}+1,\ldots,a_i-1\}\qquad (1\le i\le k).$$
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
